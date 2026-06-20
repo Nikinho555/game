@@ -1,0 +1,106 @@
+
+
+  .mensagem {
+    text-align: center;
+  }
+  input {
+    font-size: 20px;
+    border: none;
+    background-color: rgb(82, 0, 82);
+    color: white;
+    text-align: center;
+    width: 50px;
+    border-radius: 8px;
+    box-shadow: 1px 1px 2px 2px black;
+  }
+
+  .button {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-top: 8.5em;
+      display: none;
+  }
+
+  #contagem {
+  text-align: center;
+  color: white;
+  font-size: 37px;
+}
+
+  button {
+    font-size: 35px;
+    border-radius: 8px;
+    background-color: rgb(63, 22, 73);
+    box-shadow: 2px 2px 2px 2px black;
+    border: none;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20vh;
+  }
+  button:hover {
+    font-size: 40px;
+  }
+
+  body {
+    background-image: url(ChatGPT\ Image\ 19\ de\ jun.\ de\ 2026\,\ 20_06_15.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  .caixa_pontuacao {
+    .caixa_pontuacao,
+    .caixa_pontuacao_2 {
+      width: 80px;
+      height: 90px;
+      text-align: center;
+      border-radius: 8px;
+      color: white;
+      background-color: rgb(82, 0, 82);
+    }
+  }
+
+  .caixa_absoluta {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+  }
+
+  .caixa_pontuacao_2 {
+    .caixa_pontuacao,
+    .caixa_pontuacao_2 {
+      width: 80px;
+      height: 90px;
+      text-align: center;
+      border-radius: 8px;
+      color: white;
+      background-color: rgb(82, 0, 82);
+    }
+  }
+  .caixa_pontuacao > input {
+    border: none;
+    background-color: rgb(82, 0, 82);
+    padding-left: 10px;
+  }
+
+  h3 {
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    position: relative;
+    height: 50px;
+  }
+
+  p {
+    color: white;
+    font-size: 20px;
+    text-decoration: underline rgb(55, 1, 59);
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    letter-spacing: 3px;
+  }
